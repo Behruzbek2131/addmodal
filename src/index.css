@@ -1,0 +1,201 @@
+.list{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.table{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.add{
+  padding: 10px 20px;
+  border: none;
+  background-color: blue;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: 0.4s;
+}
+
+#select{
+  padding: 10px 20px;
+  border: none;
+  outline: none;
+  background-color: blue;
+  color: white;
+  border-radius: 5px;
+  border: 2px solid transparent;
+  transition: 0.4s;
+  cursor: pointer;
+}
+
+option{
+  background-color: blue;
+}
+
+#select:hover{
+  border: 2px solid blue;
+  background-color: transparent;
+  color: black;
+}
+
+.add:hover{
+  border: 2px solid blue;
+  background-color: transparent;
+  color: black;
+}
+
+.h11{
+  text-align: center;
+  font-size: 40px;
+  color: blue;
+}
+
+.lists{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  
+  width: 800px;
+  border: 2px solid black;
+  padding: 20px;
+}
+
+.info{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  border: 1px solid rgba(0,0,0,0.1);
+  padding-inline: 20px;
+  margin-top: 30px;
+  background-color: rgba(0,0,0,0.1);
+  border-radius: 10px;
+}
+
+.info_text{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.info_text h1{
+  font-size: 30px;
+}
+
+.info_text input{
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+}
+.texts{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  /* flex-direction: column; */
+}
+
+.texts p{
+  border-bottom: 1px solid black;
+}
+
+.info_btn{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btns{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  font-size: 20px;
+  border: 2px solid rgba(0,0,0,0.4);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Modalni butun ekranga yoyish va orqa fonni qoraytirish */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* Orqa fon xiraligi */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Oq oyna dizayni (Rasmga moslab) */
+.modal-content {
+  background: #f8f9fc;
+  padding: 30px;
+  border-radius: 8px;
+  width: 450px;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Tepon o'ng burchakdagi X tugmasi */
+.close-x {
+  position: absolute;
+  top: -15px;
+  right: -15px;
+  background: white;
+  border: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group input, .form-group select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.btn-add-task {
+  background: #646ff5;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-cancel {
+  background: #cccdde;
+  color: #646681;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+}
